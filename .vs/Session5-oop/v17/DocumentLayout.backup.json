@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\agecomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\agecomparer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\interfaces\\imoveonair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\interfaces\\imoveonair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\interfaces\\imoveonground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\interfaces\\imoveonground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\vechiel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\vechiel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\iseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\iseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\evenseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\evenseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\oddseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\oddseries.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\myclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session5-oop\\session5-oop\\itype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A371C6D3-8E44-4DFC-9656-C4B273517496}|Session5-oop\\Session5-oop.csproj|solutionrelative:session5-oop\\itype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgeComparer.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\AgeComparer.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\AgeComparer.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\AgeComparer.cs",
+              "RelativeToolTip": "Session5-oop\\AgeComparer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T19:45:42.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Employee.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Employee.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Employee.cs",
+              "RelativeToolTip": "Session5-oop\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T19:20:56.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Car.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Car.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Car.cs",
+              "RelativeToolTip": "Session5-oop\\Car.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:49:10.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Program.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Program.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Program.cs",
+              "RelativeToolTip": "Session5-oop\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T18:17:02.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AirPlane.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\AirPlane.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\AirPlane.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\AirPlane.cs",
+              "RelativeToolTip": "Session5-oop\\AirPlane.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:51:25.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IMoveOnAir.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Interfaces\\IMoveOnAir.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Interfaces\\IMoveOnAir.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Interfaces\\IMoveOnAir.cs",
+              "RelativeToolTip": "Session5-oop\\Interfaces\\IMoveOnAir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:48:18.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMoveOnGround.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Interfaces\\IMoveOnGround.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Interfaces\\IMoveOnGround.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Interfaces\\IMoveOnGround.cs",
+              "RelativeToolTip": "Session5-oop\\Interfaces\\IMoveOnGround.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:45:54.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vechiel.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Vechiel.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\Vechiel.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\Vechiel.cs",
+              "RelativeToolTip": "Session5-oop\\Vechiel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T15:44:37.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EvenSeries.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\EvenSeries.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\EvenSeries.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\EvenSeries.cs",
+              "RelativeToolTip": "Session5-oop\\EvenSeries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:12:34.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OddSeries.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\OddSeries.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\OddSeries.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\OddSeries.cs",
+              "RelativeToolTip": "Session5-oop\\OddSeries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:10:23.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ISeries.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\ISeries.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\ISeries.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\ISeries.cs",
+              "RelativeToolTip": "Session5-oop\\ISeries.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T12:08:02.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MyClass.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\MyClass.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\MyClass.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\MyClass.cs",
+              "RelativeToolTip": "Session5-oop\\MyClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:32:32.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IType.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\IType.cs",
+              "RelativeDocumentMoniker": "Session5-oop\\IType.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session5-oop\\Session5-oop\\IType.cs",
+              "RelativeToolTip": "Session5-oop\\IType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T11:26:34.277Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
